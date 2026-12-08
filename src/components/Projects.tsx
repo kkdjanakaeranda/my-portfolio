@@ -4,6 +4,22 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 
 const projects = [
+  {
+  "title": "Luke Hotel",
+  "type": "Informational Hotel Website - Personal Project",
+  "image": "/projects/luke-hotel.png",
+  "tech": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Supabase",
+    "ESLint"
+  ],
+  "description": "Luke Hotel is a modern, responsive informational website for a hotel in Galle, Sri Lanka, showcasing rooms, facilities, dining, a photo gallery, location details, and a contact inquiry form.",
+  "repo": "https://github.com/kkdjanakaeranda/luke_hotel",
+  "live": "https://luke-hotel-nu.vercel.app/"
+},
 {
   "title": "WanderLuxe",
   "type": "Full-Stack Web Application - Personal Project",
