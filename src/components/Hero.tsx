@@ -54,7 +54,7 @@ export default function Hero() {
 
                 <Image
                   src="/images/profile.png"
-                  alt="Janaka Eranda"
+                  alt="Janaka Eranda - Full Stack Developer and AI Engineer"
                   fill
                   priority
                   className="object-cover"
@@ -104,12 +104,11 @@ export default function Hero() {
             </div>
 
             {/* Heading */}
-            <h1 className="mt-4 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-              Hi, I'm
-            </h1>
-
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
-              <span className="bg-gradient-to-r from-white via-zinc-300 to-violet-400 bg-clip-text text-transparent">
+            <h1 className="mt-4 font-bold leading-tight">
+              <span className="block text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+                Hi, I'm
+              </span>
+              <span className="block text-3xl sm:text-4xl md:text-5xl lg:text-6xl bg-gradient-to-r from-white via-zinc-300 to-violet-400 bg-clip-text text-transparent">
                 Janaka Eranda
               </span>
             </h1>
