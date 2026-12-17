@@ -15,7 +15,10 @@ const projects = [
     "XChaCha20-Poly1305",
     "Zeroize",
     "Manifest V3"
-  ]
+  ],
+  "description": "MyPass is a 100% local-first, offline Pure Rust desktop password wallet featuring Argon2id key derivation, XChaCha20-Poly1305 AEAD encryption, automatic RAM zeroization, atomic vault storage, and a Chromium Manifest V3 autofill extension via Native Messaging.",
+  "repo": "https://github.com/kkdjanakaeranda/mypass",
+  "live": "https://mypass.konx.cc/"
 },
   {
   "title": "Luke Hotel",
