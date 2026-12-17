@@ -5,6 +5,19 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
+  "title": "MyPass",
+  "type": "Local-First Desktop Password Wallet - Personal Project",
+  "image": "/projects/mypass.png",
+  "tech": [
+    "Rust",
+    "iced",
+    "Argon2id",
+    "XChaCha20-Poly1305",
+    "Zeroize",
+    "Manifest V3"
+  ]
+},
+  {
   "title": "Luke Hotel",
   "type": "Informational Hotel Website - Personal Project",
   "image": "/projects/luke-hotel.png",
